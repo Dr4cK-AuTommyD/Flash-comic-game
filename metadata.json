@@ -1,0 +1,6 @@
+{
+  "name": "The Flash: Parallel Universes",
+  "description": "A 3D Speedster action game across parallel universes powered by WebGL and Unreal-inspired PBR lighting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
